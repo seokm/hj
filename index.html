@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>현지에게 전하는 말</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Gaegu:wght@300;400;700&family=Nanum+Pen+Script&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <canvas id="stars"></canvas>
+
+  <div class="shooting-stars">
+    <div class="shooting-star"></div>
+    <div class="shooting-star"></div>
+    <div class="shooting-star"></div>
+  </div>
+
+  <!-- 인트로 화면 -->
+  <section class="intro" id="intro">
+    <div class="intro-content">
+      <p class="intro-sub">당신에게 전하고 싶은 말이 있어요</p>
+      <h1 class="intro-title">현지에게</h1>
+      <div class="scroll-hint">
+        <span>아래로 내려주세요</span>
+        <div class="arrow"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 편지 본문 -->
+  <section class="letter-section" id="letter">
+    <div class="letter-wrapper">
+
+      <div class="letter-card reveal">
+        <div class="letter-header">
+          <span class="star-deco">✦</span>
+          <p class="letter-date">2026년 봄의 어느 날</p>
+          <span class="star-deco">✦</span>
+        </div>
+
+        <div class="letter-body">
+
+          <p class="letter-para reveal-para">처음부터 현지 너는 참 특별한 사람이었어.<br>열심히, 멋지게 살아가는 너를 보면서<br>나도 모르게 마음이 커지더라.<br>너와 나누는 대화는 늘 즐거웠고,<br>나의 하루를 나누고 싶어지고,<br>문득 네 하루는 어땠을까 궁금해지더라.</p>
+
+          <div class="divider">· · ·</div>
+
+          <p class="letter-para reveal-para">세상은 늘 어려운 문제들로 가득하고,<br>살면서 힘든 날도, 행복한 날도 많겠지.<br>그래도 네 옆에 있다면, 뭐든 괜찮을 것 같아.</p>
+
+          <div class="divider">· · ·</div>
+
+          <p class="letter-para reveal-para">앞으로의 시간들을 너와 함께 채워가고 싶어.<br>서로의 일상을 나누고,<br>힘든 순간엔 기대고,<br>좋은 순간엔 누구보다 함께 웃으면서.<br><br>바쁜 날들도, 낯선 여행지도,<br>앞으로 마주할 수많은 순간들도<br>너와 함께라면 더 특별할 것 같아.</p>
+
+          <div class="divider">· · ·</div>
+
+          <p class="letter-para reveal-para">나랑 함께 해줄래?</p>
+
+        </div>
+
+        <div class="letter-footer">
+          <p class="letter-name">석민이가</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 마지막 화면 -->
+  <section class="ending" id="ending">
+    <div class="ending-content reveal">
+      <div class="heart-container">
+        <div class="heart"></div>
+      </div>
+      <p class="ending-message">오늘 밤 야경이 유독 예쁘다면,<br>그건 내 마음이 빛나는 거야. 🌙</p>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
